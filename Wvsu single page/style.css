@@ -1,0 +1,148 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 10px;
+    padding: 0;
+    background-color: #b8baff;    
+}
+header{
+    color: rgb(8, 8, 8);
+    text-align: center;
+    padding: 1rem 0;
+
+}
+#logo{
+        border: 1px solid;
+        position: absolute;
+        top: 0;
+        align-items: cover;
+}       
+
+.container{
+    display: flex;
+    justify-content: center;
+}
+.card{
+    width: 450px;
+    background-color: #f0f0f0b4;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 2px 4px rgba(103, 92, 248, 0.2);
+    margin: 20px;
+    text-align: center;
+}
+.card:hover{
+    background-color: rgba(104, 119, 251, 0.58);
+    color: white;
+    cursor: pointer;
+}
+.con{
+    max-width: 1500px;
+    margin: 20px;
+    background:rgba(244, 244, 246, 0.766);
+    overflow: auto;
+    text-align: center;
+    border-radius: 8px;
+}
+.pic{
+    margin: 10px;
+    border-radius: 10px;
+    float: left;
+    width: 225px;
+}
+.pic img{
+    width: 100%;
+    height: auto;
+}
+.desc{
+    padding: 15px;
+    text-align: center;
+
+}
+.pic:hover{
+    background-color: rgba(123, 136, 249, 0.782);
+    color: rgb(250, 246, 246);
+    cursor: pointer;
+}
+.contact{
+    max-width: 1300px;
+    margin: 20px;
+    overflow: auto;
+    text-align: center;
+    background: rgba(251, 248, 248, 0.694);
+    border-radius: 8px;
+}
+.n{
+    margin: 10px;
+    border-radius: 10px;
+    float: left;
+    width: 285px;
+
+}
+.n:hover{
+    background-color: rgba(123, 136, 249, 0.766);
+    color: rgb(250, 246, 246);
+    cursor: pointer;
+}
+footer{
+    text-align: center;
+}
+
+@media screen (max-width: 1232px)
+{
+    .logo{
+        width: 100px;
+        align-items: center;
+    }
+    h1{
+        font-size: 0.9rem;
+    }
+    
+}
+
+@media(max-width: 1232px)
+{
+    .container{
+       font-size: 1.3rem;
+    }
+    .card{
+        font-size: 0.9rem;
+    }
+    
+    h2{
+        font-size: 1rem;
+    }
+    p{
+        font-size: 0.9rem;
+    }
+
+}
+@media(max-width: 1232px)
+{
+    .con{
+        align-items: center;
+    }
+    .pic{
+        width: 100px;
+        font-size: 0.9rem;
+    }
+    .desc{
+        font-size: 1rem;
+    }
+
+}
+
+
+@media(max-width: 1232px)
+{
+    .contact{
+        font-size: 1rem;
+    }
+    .n{
+        font-size: 0.9rem;
+        width: 110px;
+    }
+    h4{
+        font-size: 1rem;
+    }
+}
+   
